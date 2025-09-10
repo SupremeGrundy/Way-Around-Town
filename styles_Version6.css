@@ -1,0 +1,26 @@
+.whatsapp-community-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #fff;
+  background: #25d366;
+  font-weight: 600;
+  border-radius: 22px;
+  padding: 8px 20px;
+  margin-top: 12px;
+  text-decoration: none;
+  box-shadow: 0 2px 8px rgba(30,41,59,0.09);
+  transition: background 0.2s, box-shadow 0.2s;
+  font-size: 1rem;
+}
+
+.whatsapp-community-btn:hover {
+  background: #1ebe57;
+  box-shadow: 0 4px 12px rgba(30,41,59,0.19);
+}
+
+.whatsapp-icon {
+  height: 24px;
+  width: 24px;
+  vertical-align: middle;
+}
